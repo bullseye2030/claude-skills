@@ -1,0 +1,39 @@
+{
+  "airports": [
+    {"code": "LHR", "name": "London Heathrow",         "city": "London",    "region": "England",          "group": "london",   "type": "major"},
+    {"code": "LGW", "name": "London Gatwick",           "city": "London",    "region": "England",          "group": "london",   "type": "major"},
+    {"code": "STN", "name": "London Stansted",          "city": "London",    "region": "England",          "group": "london",   "type": "major"},
+    {"code": "LTN", "name": "London Luton",             "city": "London",    "region": "England",          "group": "london",   "type": "major"},
+    {"code": "LCY", "name": "London City",              "city": "London",    "region": "England",          "group": "london",   "type": "major"},
+    {"code": "SEN", "name": "London Southend",          "city": "London",    "region": "England",          "group": "london",   "type": "regional"},
+    {"code": "MAN", "name": "Manchester",               "city": "Manchester","region": "England",          "group": null,       "type": "major"},
+    {"code": "BHX", "name": "Birmingham",               "city": "Birmingham","region": "England",          "group": null,       "type": "major"},
+    {"code": "EDI", "name": "Edinburgh",                "city": "Edinburgh", "region": "Scotland",         "group": "scotland", "type": "major"},
+    {"code": "GLA", "name": "Glasgow International",   "city": "Glasgow",   "region": "Scotland",         "group": "scotland", "type": "major"},
+    {"code": "PIK", "name": "Glasgow Prestwick",        "city": "Glasgow",   "region": "Scotland",         "group": "scotland", "type": "regional"},
+    {"code": "BRS", "name": "Bristol",                  "city": "Bristol",   "region": "England",          "group": null,       "type": "major"},
+    {"code": "NCL", "name": "Newcastle",                "city": "Newcastle", "region": "England",          "group": null,       "type": "major"},
+    {"code": "LBA", "name": "Leeds Bradford",           "city": "Leeds",     "region": "England",          "group": null,       "type": "regional"},
+    {"code": "LPL", "name": "Liverpool John Lennon",   "city": "Liverpool", "region": "England",          "group": null,       "type": "regional"},
+    {"code": "EMA", "name": "East Midlands",            "city": "Nottingham","region": "England",          "group": null,       "type": "regional"},
+    {"code": "BFS", "name": "Belfast International",   "city": "Belfast",   "region": "Northern Ireland", "group": "belfast",  "type": "major"},
+    {"code": "BHD", "name": "Belfast George Best City","city": "Belfast",   "region": "Northern Ireland", "group": "belfast",  "type": "regional"},
+    {"code": "SOU", "name": "Southampton",              "city": "Southampton","region": "England",         "group": null,       "type": "regional"},
+    {"code": "ABZ", "name": "Aberdeen",                 "city": "Aberdeen",  "region": "Scotland",         "group": "scotland", "type": "regional"},
+    {"code": "EXT", "name": "Exeter",                   "city": "Exeter",    "region": "England",          "group": null,       "type": "regional"},
+    {"code": "BOH", "name": "Bournemouth",              "city": "Bournemouth","region": "England",         "group": null,       "type": "regional"},
+    {"code": "CWL", "name": "Cardiff",                  "city": "Cardiff",   "region": "Wales",            "group": null,       "type": "regional"},
+    {"code": "INV", "name": "Inverness",                "city": "Inverness", "region": "Scotland",         "group": "scotland", "type": "regional"},
+    {"code": "MME", "name": "Teesside",                 "city": "Teesside",  "region": "England",          "group": null,       "type": "regional"},
+    {"code": "DSA", "name": "Doncaster Sheffield",     "city": "Doncaster", "region": "England",          "group": null,       "type": "regional"},
+    {"code": "NWI", "name": "Norwich",                  "city": "Norwich",   "region": "England",          "group": null,       "type": "regional"},
+    {"code": "HUY", "name": "Humberside",               "city": "Grimsby",   "region": "England",          "group": null,       "type": "regional"}
+  ],
+  "groups": {
+    "london":     ["LHR", "LGW", "STN", "LTN", "LCY", "SEN"],
+    "scotland":   ["EDI", "GLA", "PIK", "ABZ", "INV"],
+    "belfast":    ["BFS", "BHD"],
+    "major":      ["LHR", "LGW", "STN", "LTN", "LCY", "MAN", "BHX", "EDI", "GLA", "BRS", "NCL"],
+    "all":        ["LHR", "LGW", "STN", "LTN", "LCY", "SEN", "MAN", "BHX", "EDI", "GLA", "PIK", "BRS", "NCL", "LBA", "LPL", "EMA", "BFS", "BHD", "SOU", "ABZ", "EXT", "BOH", "CWL", "INV", "MME", "DSA", "NWI", "HUY"]
+  }
+}

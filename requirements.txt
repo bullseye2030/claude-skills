@@ -1,0 +1,9 @@
+# Airbnb Finder dependencies
+pyairbnb
+rich
+requests
+
+# Flight Finder dependencies
+fast-flights
+playwright
+# After installing, also run: playwright install chromium

@@ -1,0 +1,248 @@
+{
+  "regions": {
+    "europe": {
+      "label": "European City Break",
+      "description": "Major European cities, 1-4 hours from UK",
+      "airports": [
+        {"code": "AMS", "name": "Amsterdam",       "country": "Netherlands"},
+        {"code": "CDG", "name": "Paris",            "country": "France"},
+        {"code": "BCN", "name": "Barcelona",        "country": "Spain"},
+        {"code": "MAD", "name": "Madrid",           "country": "Spain"},
+        {"code": "FCO", "name": "Rome",             "country": "Italy"},
+        {"code": "MXP", "name": "Milan",            "country": "Italy"},
+        {"code": "VCE", "name": "Venice",           "country": "Italy"},
+        {"code": "NAP", "name": "Naples",           "country": "Italy"},
+        {"code": "LIS", "name": "Lisbon",           "country": "Portugal"},
+        {"code": "OPO", "name": "Porto",            "country": "Portugal"},
+        {"code": "VIE", "name": "Vienna",           "country": "Austria"},
+        {"code": "PRG", "name": "Prague",           "country": "Czech Republic"},
+        {"code": "BUD", "name": "Budapest",         "country": "Hungary"},
+        {"code": "WAW", "name": "Warsaw",           "country": "Poland"},
+        {"code": "KRK", "name": "Krakow",           "country": "Poland"},
+        {"code": "CPH", "name": "Copenhagen",       "country": "Denmark"},
+        {"code": "ARN", "name": "Stockholm",        "country": "Sweden"},
+        {"code": "OSL", "name": "Oslo",             "country": "Norway"},
+        {"code": "HEL", "name": "Helsinki",         "country": "Finland"},
+        {"code": "DUB", "name": "Dublin",           "country": "Ireland"},
+        {"code": "BRU", "name": "Brussels",         "country": "Belgium"},
+        {"code": "ZRH", "name": "Zurich",           "country": "Switzerland"},
+        {"code": "GVA", "name": "Geneva",           "country": "Switzerland"},
+        {"code": "BER", "name": "Berlin",           "country": "Germany"},
+        {"code": "MUC", "name": "Munich",           "country": "Germany"},
+        {"code": "HAM", "name": "Hamburg",          "country": "Germany"},
+        {"code": "ATH", "name": "Athens",           "country": "Greece"},
+        {"code": "SKG", "name": "Thessaloniki",     "country": "Greece"},
+        {"code": "IST", "name": "Istanbul",         "country": "Turkey"},
+        {"code": "RIX", "name": "Riga",             "country": "Latvia"},
+        {"code": "TLL", "name": "Tallinn",          "country": "Estonia"},
+        {"code": "VNO", "name": "Vilnius",          "country": "Lithuania"},
+        {"code": "KEF", "name": "Reykjavik",        "country": "Iceland"},
+        {"code": "LJU", "name": "Ljubljana",        "country": "Slovenia"},
+        {"code": "DBV", "name": "Dubrovnik",        "country": "Croatia"},
+        {"code": "SPU", "name": "Split",            "country": "Croatia"}
+      ]
+    },
+    "mediterranean": {
+      "label": "Mediterranean & Beach",
+      "description": "Sun, sea, sand — Canaries, Balearics, Greek islands, Turkey, Morocco",
+      "airports": [
+        {"code": "PMI", "name": "Palma de Mallorca", "country": "Spain"},
+        {"code": "IBZ", "name": "Ibiza",              "country": "Spain"},
+        {"code": "MAH", "name": "Menorca",            "country": "Spain"},
+        {"code": "AGP", "name": "Malaga (Costa del Sol)", "country": "Spain"},
+        {"code": "ALC", "name": "Alicante",           "country": "Spain"},
+        {"code": "TFS", "name": "Tenerife South",     "country": "Spain"},
+        {"code": "TFN", "name": "Tenerife North",     "country": "Spain"},
+        {"code": "LPA", "name": "Gran Canaria",       "country": "Spain"},
+        {"code": "ACE", "name": "Lanzarote",          "country": "Spain"},
+        {"code": "FUE", "name": "Fuerteventura",      "country": "Spain"},
+        {"code": "MLA", "name": "Malta",              "country": "Malta"},
+        {"code": "HER", "name": "Heraklion (Crete)",  "country": "Greece"},
+        {"code": "CFU", "name": "Corfu",              "country": "Greece"},
+        {"code": "RHO", "name": "Rhodes",             "country": "Greece"},
+        {"code": "JTR", "name": "Santorini",          "country": "Greece"},
+        {"code": "JMK", "name": "Mykonos",            "country": "Greece"},
+        {"code": "KGS", "name": "Kos",               "country": "Greece"},
+        {"code": "PFO", "name": "Paphos (Cyprus)",    "country": "Cyprus"},
+        {"code": "LCA", "name": "Larnaca (Cyprus)",   "country": "Cyprus"},
+        {"code": "FAO", "name": "Faro (Algarve)",     "country": "Portugal"},
+        {"code": "NCE", "name": "Nice",               "country": "France"},
+        {"code": "MRS", "name": "Marseille",          "country": "France"},
+        {"code": "DLM", "name": "Dalaman",            "country": "Turkey"},
+        {"code": "AYT", "name": "Antalya",            "country": "Turkey"},
+        {"code": "BJV", "name": "Bodrum",             "country": "Turkey"},
+        {"code": "TUN", "name": "Tunis",              "country": "Tunisia"},
+        {"code": "DJE", "name": "Djerba",             "country": "Tunisia"},
+        {"code": "HRG", "name": "Hurghada",           "country": "Egypt"},
+        {"code": "SSH", "name": "Sharm El Sheikh",    "country": "Egypt"},
+        {"code": "RAK", "name": "Marrakech",          "country": "Morocco"},
+        {"code": "AGA", "name": "Agadir",             "country": "Morocco"},
+        {"code": "CMN", "name": "Casablanca",         "country": "Morocco"},
+        {"code": "CTA", "name": "Catania (Sicily)",   "country": "Italy"},
+        {"code": "CAG", "name": "Cagliari (Sardinia)","country": "Italy"},
+        {"code": "DBV", "name": "Dubrovnik",          "country": "Croatia"},
+        {"code": "SPU", "name": "Split",              "country": "Croatia"},
+        {"code": "ATH", "name": "Athens",             "country": "Greece"}
+      ]
+    },
+    "ski": {
+      "label": "Ski Resorts",
+      "description": "Closest airports to major European ski resorts",
+      "airports": [
+        {"code": "GVA", "name": "Geneva (French/Swiss Alps)",  "country": "Switzerland"},
+        {"code": "INN", "name": "Innsbruck (Tyrol, Austria)",  "country": "Austria"},
+        {"code": "SZG", "name": "Salzburg (Austria)",          "country": "Austria"},
+        {"code": "ZRH", "name": "Zurich (Swiss Alps)",         "country": "Switzerland"},
+        {"code": "LJU", "name": "Ljubljana (Slovenia — Kranjska Gora)", "country": "Slovenia"},
+        {"code": "NCE", "name": "Nice (French Riviera Alps)",  "country": "France"},
+        {"code": "TRN", "name": "Turin (Italian Alps)",        "country": "Italy"},
+        {"code": "VCE", "name": "Venice (Dolomites)",          "country": "Italy"},
+        {"code": "MUC", "name": "Munich (Bavarian Alps)",      "country": "Germany"}
+      ]
+    },
+    "middle_east": {
+      "label": "Middle East & Gulf",
+      "description": "Dubai, Abu Dhabi, Doha, and the wider Gulf region",
+      "airports": [
+        {"code": "DXB", "name": "Dubai",         "country": "UAE"},
+        {"code": "AUH", "name": "Abu Dhabi",     "country": "UAE"},
+        {"code": "DOH", "name": "Doha",          "country": "Qatar"},
+        {"code": "MCT", "name": "Muscat",        "country": "Oman"},
+        {"code": "AMM", "name": "Amman",         "country": "Jordan"},
+        {"code": "TLV", "name": "Tel Aviv",      "country": "Israel"},
+        {"code": "BAH", "name": "Bahrain",       "country": "Bahrain"},
+        {"code": "KWI", "name": "Kuwait City",   "country": "Kuwait"}
+      ]
+    },
+    "north_america": {
+      "label": "North America",
+      "description": "USA, Canada, and Mexico",
+      "airports": [
+        {"code": "JFK", "name": "New York JFK",         "country": "USA"},
+        {"code": "EWR", "name": "New York Newark",      "country": "USA"},
+        {"code": "LAX", "name": "Los Angeles",          "country": "USA"},
+        {"code": "MIA", "name": "Miami",                "country": "USA"},
+        {"code": "ORD", "name": "Chicago",              "country": "USA"},
+        {"code": "SFO", "name": "San Francisco",        "country": "USA"},
+        {"code": "BOS", "name": "Boston",               "country": "USA"},
+        {"code": "SEA", "name": "Seattle",              "country": "USA"},
+        {"code": "LAS", "name": "Las Vegas",            "country": "USA"},
+        {"code": "YYZ", "name": "Toronto",              "country": "Canada"},
+        {"code": "YVR", "name": "Vancouver",            "country": "Canada"},
+        {"code": "YUL", "name": "Montreal",             "country": "Canada"},
+        {"code": "MEX", "name": "Mexico City",          "country": "Mexico"},
+        {"code": "CUN", "name": "Cancun",               "country": "Mexico"}
+      ]
+    },
+    "caribbean": {
+      "label": "Caribbean",
+      "description": "Islands, beaches, rum — typically via hub like MIA/JFK or direct charter",
+      "airports": [
+        {"code": "BGI", "name": "Barbados",              "country": "Barbados"},
+        {"code": "UVF", "name": "Saint Lucia",           "country": "Saint Lucia"},
+        {"code": "ANU", "name": "Antigua",               "country": "Antigua"},
+        {"code": "MBJ", "name": "Montego Bay (Jamaica)", "country": "Jamaica"},
+        {"code": "NAS", "name": "Nassau (Bahamas)",      "country": "Bahamas"},
+        {"code": "PUJ", "name": "Punta Cana (Dom. Rep.)","country": "Dominican Republic"},
+        {"code": "SJU", "name": "San Juan (Puerto Rico)","country": "Puerto Rico"},
+        {"code": "HAV", "name": "Havana (Cuba)",         "country": "Cuba"},
+        {"code": "POS", "name": "Trinidad & Tobago",     "country": "T&T"}
+      ]
+    },
+    "southeast_asia": {
+      "label": "South & Southeast Asia",
+      "description": "Thailand, Bali, Singapore, India, Vietnam, and more",
+      "airports": [
+        {"code": "BKK", "name": "Bangkok Suvarnabhumi", "country": "Thailand"},
+        {"code": "HKT", "name": "Phuket",              "country": "Thailand"},
+        {"code": "KBV", "name": "Krabi",               "country": "Thailand"},
+        {"code": "SIN", "name": "Singapore",           "country": "Singapore"},
+        {"code": "KUL", "name": "Kuala Lumpur",        "country": "Malaysia"},
+        {"code": "DPS", "name": "Bali",                "country": "Indonesia"},
+        {"code": "MNL", "name": "Manila",              "country": "Philippines"},
+        {"code": "SGN", "name": "Ho Chi Minh City",    "country": "Vietnam"},
+        {"code": "HAN", "name": "Hanoi",               "country": "Vietnam"},
+        {"code": "REP", "name": "Siem Reap (Cambodia)","country": "Cambodia"},
+        {"code": "CMB", "name": "Colombo (Sri Lanka)", "country": "Sri Lanka"},
+        {"code": "DEL", "name": "Delhi",               "country": "India"},
+        {"code": "BOM", "name": "Mumbai",              "country": "India"},
+        {"code": "GOI", "name": "Goa",                 "country": "India"},
+        {"code": "MAA", "name": "Chennai",             "country": "India"}
+      ]
+    },
+    "east_asia": {
+      "label": "East Asia & Pacific",
+      "description": "Japan, South Korea, China, Hong Kong, Australia, New Zealand",
+      "airports": [
+        {"code": "HKG", "name": "Hong Kong",     "country": "Hong Kong"},
+        {"code": "NRT", "name": "Tokyo Narita",  "country": "Japan"},
+        {"code": "HND", "name": "Tokyo Haneda",  "country": "Japan"},
+        {"code": "KIX", "name": "Osaka",         "country": "Japan"},
+        {"code": "ICN", "name": "Seoul",         "country": "South Korea"},
+        {"code": "TPE", "name": "Taipei",        "country": "Taiwan"},
+        {"code": "PVG", "name": "Shanghai",      "country": "China"},
+        {"code": "PEK", "name": "Beijing",       "country": "China"},
+        {"code": "SYD", "name": "Sydney",        "country": "Australia"},
+        {"code": "MEL", "name": "Melbourne",     "country": "Australia"},
+        {"code": "BNE", "name": "Brisbane",      "country": "Australia"},
+        {"code": "PER", "name": "Perth",         "country": "Australia"},
+        {"code": "AKL", "name": "Auckland",      "country": "New Zealand"}
+      ]
+    },
+    "africa": {
+      "label": "Africa",
+      "description": "South Africa, East Africa, West Africa, North Africa",
+      "airports": [
+        {"code": "JNB", "name": "Johannesburg",  "country": "South Africa"},
+        {"code": "CPT", "name": "Cape Town",     "country": "South Africa"},
+        {"code": "NBO", "name": "Nairobi",       "country": "Kenya"},
+        {"code": "ZNZ", "name": "Zanzibar",      "country": "Tanzania"},
+        {"code": "MBA", "name": "Mombasa",       "country": "Kenya"},
+        {"code": "ADD", "name": "Addis Ababa",   "country": "Ethiopia"},
+        {"code": "ACC", "name": "Accra",         "country": "Ghana"},
+        {"code": "LOS", "name": "Lagos",         "country": "Nigeria"},
+        {"code": "CAI", "name": "Cairo",         "country": "Egypt"},
+        {"code": "MRU", "name": "Mauritius",     "country": "Mauritius"},
+        {"code": "SEZ", "name": "Seychelles",    "country": "Seychelles"}
+      ]
+    },
+    "south_america": {
+      "label": "South America",
+      "description": "Brazil, Argentina, Colombia, Peru, Chile",
+      "airports": [
+        {"code": "GRU", "name": "São Paulo",    "country": "Brazil"},
+        {"code": "GIG", "name": "Rio de Janeiro","country": "Brazil"},
+        {"code": "EZE", "name": "Buenos Aires", "country": "Argentina"},
+        {"code": "BOG", "name": "Bogotá",       "country": "Colombia"},
+        {"code": "LIM", "name": "Lima",         "country": "Peru"},
+        {"code": "SCL", "name": "Santiago",     "country": "Chile"},
+        {"code": "MDE", "name": "Medellín",     "country": "Colombia"}
+      ]
+    },
+    "indian_ocean": {
+      "label": "Indian Ocean & Island Paradises",
+      "description": "Maldives, Seychelles, Mauritius, Zanzibar, Bali",
+      "airports": [
+        {"code": "MLE", "name": "Maldives (Malé)",   "country": "Maldives"},
+        {"code": "SEZ", "name": "Seychelles (Mahé)", "country": "Seychelles"},
+        {"code": "MRU", "name": "Mauritius",         "country": "Mauritius"},
+        {"code": "ZNZ", "name": "Zanzibar",          "country": "Tanzania"},
+        {"code": "DPS", "name": "Bali",              "country": "Indonesia"},
+        {"code": "CMB", "name": "Sri Lanka",         "country": "Sri Lanka"},
+        {"code": "GOI", "name": "Goa",               "country": "India"}
+      ]
+    }
+  },
+  "aliases": {
+    "europe":      ["europe", "european"],
+    "beach":       ["mediterranean", "indian_ocean"],
+    "sun":         ["mediterranean"],
+    "ski":         ["ski"],
+    "usa":         ["north_america"],
+    "america":     ["north_america", "caribbean", "south_america"],
+    "asia":        ["southeast_asia", "east_asia"],
+    "africa":      ["africa"],
+    "long_haul":   ["north_america", "caribbean", "southeast_asia", "east_asia", "africa", "south_america"],
+    "world":       ["europe", "mediterranean", "middle_east", "north_america", "caribbean", "southeast_asia", "east_asia", "africa", "south_america", "indian_ocean"]
+  }
+}

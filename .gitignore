@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Output files the scripts generate
+*.csv
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# OS noise
+.DS_Store
+Thumbs.db
