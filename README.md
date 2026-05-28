@@ -24,7 +24,7 @@ Both work by calling unofficial scraping libraries under the hood. That's what m
 ### 1. Clone this repository
 
 ```bash
-git clone <url> ~/claude-skills
+git clone https://github.com/bullseye2030/claude-skills ~/claude-skills
 ```
 
 Put it wherever you keep your Claude Code files.
